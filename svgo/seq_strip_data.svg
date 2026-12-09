@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+    <g fill="#fff">
+        <path d="M111.5 103a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h10a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5zm.5 1h9v2h-9z" style="display:inline;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:fill markers stroke;opacity:1" transform="matrix(100 0 0 100 -11000 -9600)"/>
+        <path d="M450 100c-27.613.003-49.997 22.387-50 50v300c.003 27.613 22.387 49.997 50 50h1000c27.613-.003 49.997-22.387 50-50V150c0-27.613-22.387-49.997-50-50zm50 100h900v200H500Z" style="display:inline;opacity:1;stroke:none;stroke-width:100;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:fill markers stroke"/>
+    </g>
+</svg>
